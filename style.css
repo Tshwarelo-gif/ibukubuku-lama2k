@@ -1,6 +1,8 @@
 body{
-    font-family:Arial,sans-serif;
-    background-color: white;
+    font-family:'Poppins',sans-serif;
+    background-color: #f5f7ff;
+    color:#222;
+    margin:0;
 }
 *{
     margin: 0px;
@@ -20,26 +22,30 @@ nav h1{
 nav ul{
     display: flex;
     list-style: none;
+    gap: 20px;
 }
 nav ul li{
     margin-left: 20px;
 }
-.home{
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg,#1e3c72,#2a2598);
     height: 90vh
 }
-.home-text h2{
+.hero-text h2{
     font-size: 55px;
     margin-bottom: 25px;
 }
-.home-text p{
+.hero-text p{
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+.hero-text p{
     font-size: 20px;
     margin-bottom: 25px;
 }
-.home-text p{
-    font-size: 20px;
-    margin-bottom: 25px;
-}
-.home button{
+.hero button{
     padding: 15px 30px;
     border: none;
     background-color: #00b894;
@@ -48,7 +54,7 @@ nav ul li{
     border-radius: 5px;
     cursor: pointer;
 }
-.home button:hover{
+.hero button:hover{
     background-color: #059c76;
 }
 .features{
